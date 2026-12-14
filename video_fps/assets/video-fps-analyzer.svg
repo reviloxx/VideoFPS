@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Video FPS Analyzer icon">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16324f"/>
+      <stop offset="100%" stop-color="#245b78"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ff8c42"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="url(#panel)"/>
+  <rect x="24" y="30" width="80" height="52" rx="10" fill="#f5f7fb" opacity="0.96"/>
+  <rect x="30" y="36" width="10" height="8" rx="2" fill="#9cb7c9"/>
+  <rect x="30" y="49" width="10" height="8" rx="2" fill="#9cb7c9"/>
+  <rect x="30" y="62" width="10" height="8" rx="2" fill="#9cb7c9"/>
+  <rect x="88" y="36" width="10" height="8" rx="2" fill="#9cb7c9"/>
+  <rect x="88" y="49" width="10" height="8" rx="2" fill="#9cb7c9"/>
+  <rect x="88" y="62" width="10" height="8" rx="2" fill="#9cb7c9"/>
+  <polygon points="52,42 52,70 76,56" fill="url(#accent)"/>
+  <path d="M64 102a30 30 0 1 1 30-30" fill="none" stroke="#dce6ef" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 102a30 30 0 0 0 26-15" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="64" cy="72" r="6" fill="#ffd166"/>
+  <path d="M64 72 79 61" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+</svg>
